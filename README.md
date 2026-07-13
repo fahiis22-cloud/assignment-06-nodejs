@@ -15,4 +15,5 @@ node server.js
 Server `http://localhost:5000`
 
 ## Project Structure
-- `server.js` - মূল সার্ভার ফাইল যেখানে সব route এবং logic আছে
+- `server.js` - have all route and logic
+- 
