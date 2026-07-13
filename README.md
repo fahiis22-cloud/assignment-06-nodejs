@@ -16,4 +16,3 @@ Server `http://localhost:5000`
 
 ## Project Structure
 - `server.js` - have all route and logic
-- 
